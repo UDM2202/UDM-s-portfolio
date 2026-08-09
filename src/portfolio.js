@@ -23,7 +23,7 @@ const greeting = {
   username: "UDM",
   title: "Hi all, I'm UDM",
   subTitle: emoji(
-    "A passionate Frontend Web Developer 🚀 having an experience of building Websites  with JavaScript / Reactjs / Nodejs and some other cool libraries and frameworks."
+    "A passionate Fullstack Web Developer, having an experience of building Websites  with JavaScript / Reactjs / Nodejs / Python and some other cool libraries and frameworks."
   ),
   resumeLink:
     "", // Set to empty to hide the button
@@ -48,10 +48,10 @@ const socialMediaLinks = {
 
 const skillsSection = {
   title: "What I do",
-  subTitle: "PASSIONATE FRONTEND DEVELOPER CREATING ENGAGING WEB EXPERIENCES WITH MODERN TECHNOLOGIES",
+  subTitle: "Web3 developer with 3+ years of experience building production-grade decentralized applications, multi-chain AI integrations, and NFT/DeFi platforms. Proven track record in architecting modular protocols, real-time on-chain intelligence layers, and autonomous AI agents. Skilled in Solidity, TypeScript, React, Tailwind CSS, Three.js, and cutting-edge blockchain frameworks. Known for rapid prototyping, technical documentation, and delivering solutions investors and founders can trust. ",
   skills: [
     emoji(
-      "⚡ Build responsive and visually appealing websites using HTML5, CSS3, and JavaScript"
+      "⚡ Build responsive and visually appealing websites using HTML5, CSS3, and React JS"
     ),
     emoji("⚡ Develop dynamic, component-based user interfaces with React.js"),
     emoji(
@@ -96,24 +96,24 @@ https://fontawesome.com/icons?d=gallery */
       fontAwesomeClassname: "fab fa-npm"
     },
     {
-      // skillName: "sql-database",
-      // fontAwesomeClassname: "fas fa-database"
+      skillName: "sql-database",
+      fontAwesomeClassname: "fas fa-database"
     },
     {
-      // skillName: "aws",
-      // fontAwesomeClassname: "fab fa-aws"
+      skillName: "aws",
+      fontAwesomeClassname: "fab fa-aws"
     },
     {
-      // skillName: "firebase",
-      // fontAwesomeClassname: "fas fa-fire"
+      skillName: "firebase",
+      fontAwesomeClassname: "fas fa-fire"
     },
     {
-      // skillName: "python",
-      // fontAwesomeClassname: "fab fa-python"
+      skillName: "python",
+      fontAwesomeClassname: "fab fa-python"
     },
     {
-      // skillName: "docker",
-      // fontAwesomeClassname: "fab fa-docker"
+      skillName: "docker",
+      fontAwesomeClassname: "fab fa-docker"
     }
   ],
   display: true // Set false to hide this section, defaults to true
@@ -164,6 +164,14 @@ const techStack = {
       progressPercentage: "90%"
     },
     {
+      Stack: "TypeScript",
+      progressPercentage: "80%"
+    },
+    {
+      Stack: "Python",
+      progressPercentage: "90%"
+    },
+    {
       Stack: "React js",
       progressPercentage: "85%"
     }
@@ -188,7 +196,7 @@ const workExperiences = {
       ]
     },
     {
-      role: "Front-End Development Intern",
+      role: "Web Development Intern",
       company: "ByteWorks Studio",
       // companylogo: require("./assets/images/quoraLogo.png"),
       date: "Oct 2022 – May 2023",
@@ -198,7 +206,7 @@ const workExperiences = {
       
     },
     {
-      role: "Junior Frontend Developer",
+      role: "Junior Fullsack Developer",
       company: "CodeSpark Digital",
       companylogo: require("./assets/images/airbnbLogo.png"),
 
@@ -223,85 +231,52 @@ const openSource = {
 
 const bigProjects = {
   title: "Recent Projects",
-  subtitle: "SOME STARTUPS AND COMPANIES THAT I HELPED TO CREATE THEIR WEBPAGE",
+  subtitle: "SOME STARTUPS AND COMPANIES THAT I HELPED TO CREATE THEIR APP",
   projects: [
     {
-      image: require("./assets/images/Shoe-store2.png"),
-      projectName: "Imohs Collection",
-      projectDesc: "A shoe collection store",
+      image: require("./assets/images/mclo.png"),
+      projectName: "MLO — Meme Lifecycle Oracle ",
+      projectDesc: "Built a real-time lifecycle oracle for BEP-20 tokens on BNB Chain.",
       footerLink: [
         {
           name: "Visit Website",
-          url: "https://imohscollectionz.com/"
+          url: "https://mclo.vercel.app/"
         }
         //  you can add extra buttons here.
       ]
     },
     {
-      image: require("./assets/images/food.png"),
-      projectName: "Rubbies Chops",
-      projectDesc: "An Intercontinental Food Restaurant",
+      image: require("./assets/images/Cupfolio.png"),
+      projectName: "CupFolio — AI World Cup Portfolio Manager ",
+      projectDesc: "Built autonomous AI agent managing FIFA World Cup 2026 portfolios on X Layer Mainnet. Real-time upset detection, position rebalancing, and on-chain execution. ",
       footerLink: [
         {
           name: "Visit Website",
-          url: "https://food-api-green.vercel.app/"
+          url: "https://cupfolio-coral.vercel.app/"
         }
       ]
     }
     ,
     {
-      image: require("./assets/images/movie-site.png"),
-      projectName: "Movie Explorer",
-      projectDesc: "React Movie App with TMDB API",
+      image: require("./assets/images/bema.png"),
+      projectName: "BEMA — Public AI Investment Committee",
+      projectDesc: "Developed 4 autonomous AI agents debating treasury decisions, majority vote execution on chain. ",
       footerLink: [
         {
           name: "Visit Website",
-          url: "https://movie-app-flax-eta.vercel.app/"
+          url: "https://b3ma.vercel.app/"
         }
       ]
     }
     ,
     {
-      image: require("./assets/images/Sample2.png"),
-      projectName: "BloomsOfAllure",
-      projectDesc: "The frontend of a creative community project involving content voting",
+      image: require("./assets/images/proofpay.png"),
+      projectName: "0G Infer SDK — Verifiable On-Chain AI Inference ",
+      projectDesc: "Developed a production-grade protocol embedding AI inference within blockchain transactions on 0G Network (Chain ID: 16661)",
       footerLink: [
         {
           name: "Visit Website",
-          url: "https://bloomsofallure.com/"
-        }
-      ]
-    },
-    {
-      image: require("./assets/images/Taxi-desktop.png"),
-      projectName: "MY TAXI",
-      projectDesc: "A sleek, modern admin panel built for taxi businesses",
-      footerLink: [
-        {
-          name: "Visit Website",
-          url: "https://my-taxi-app-ten.vercel.app/"
-        }
-      ]
-    },
-    {
-      image: require("./assets/images/Weather-app.png"),
-      projectName: "WEATHER APP",
-      projectDesc: "A real-time weather forecasting app with responsive UI and location-based search.",
-      footerLink: [
-        {
-          name: "Visit Website",
-          url: "https://weather-app1-drab.vercel.app/"
-        }
-      ]
-    },
-    {
-      image: require("./assets/images/struct-ai.png"),
-      projectName: "STRUCT AI",
-      projectDesc: "An AI-powered platform for structural engineering analysis and design.",
-      footerLink: [
-        {
-          name: "Visit Website",
-          url: "https://struct-ai-ashen.vercel.app/#signup"
+          url: "https://proofpay-sdk.vercel.app/"
         }
       ]
     }
