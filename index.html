@@ -73,6 +73,11 @@ h2 span{background:linear-gradient(var(--signal),var(--signal)) 0 96%/0 .14em no
 @keyframes mark{to{background-size:100% .14em}}
 .about{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:32px clamp(40px,8vw,112px);padding-top:clamp(96px,14vw,200px);padding-bottom:clamp(96px,14vw,200px)}
 .about p{margin:0 0 22px;max-width:60ch;font-size:1.13rem}
+.about .sub{margin-top:clamp(40px,6vw,88px)}
+.about table{margin-top:clamp(40px,6vw,88px);border-collapse:collapse;width:100%}
+.about th,.about td{text-align:left;vertical-align:top;padding:0 0 22px}
+.about th{width:10.5rem;padding-right:24px;font-weight:650}
+.about td{color:var(--soft)}
 .contact{background:var(--band);color:#fff;padding:clamp(88px,12vw,170px) 0}
 .contact p{margin:20px 0 44px;font-size:1.13rem}
 .contact a{color:#fff}.contact :focus-visible{outline-color:var(--signal)}
@@ -85,7 +90,7 @@ a{transition:color .25s,text-decoration-color .25s}
 .truck:focus-visible{outline:none}.truck:focus-visible .box{stroke:var(--blue);stroke-width:4}
 .bridge .member{transition:stroke .3s}
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.45s}
-@media(max-width:800px){.project,.about{grid-template-columns:minmax(0,1fr)}.left .shot{order:-1}header nav{order:3;width:100%;margin:0}.truck text{font-size:19px}}
+@media(max-width:800px){.project,.about{grid-template-columns:minmax(0,1fr)}.left .shot{order:-1}.about table{margin-top:0}.about th{width:7.5rem;padding-right:16px}header nav{order:3;width:100%;margin:0}.truck text{font-size:19px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,::view-transition-old(root),::view-transition-new(root){transition:none!important;animation-duration:.01s!important;animation-delay:0s!important}}
 </style>
 </head>
@@ -153,10 +158,19 @@ a{transition:color .25s,text-decoration-color .25s}
   <section class="about wrap" id="about">
     <h2>About</h2>
     <div>
-      <p>I studied civil engineering at the University of Benin and finished with a First Class (4.56/5.0). My final-year project tested whether a neural network could forecast a community's water demand better than plain regression. On the data I had, it couldn't.</p>
-      <p>While I was there I also taught web development to other students. These days I write software, and I look after Linux servers at InfoData Pro Services.</p>
-      <p>The full list of tools and dates is in <a href="assets/Daniel_Ulokaji_Software_Engineer_CV.pdf">my CV</a>.</p>
+      <p>I'm a full-stack developer, and the frontend is where I'm strongest. I work remotely from Nigeria, usually on products where a mistake costs somebody something: a structural design, a freight booking, a player's money.</p>
+      <p>I came to software from civil engineering, which I studied at the University of Benin (First Class, 4.56/5.0). Engineers are taught to check a result a second way before trusting it, and I kept that habit. It's why I test calculations by hand and attack my own servers.</p>
+      <p>I'm comfortable taking a feature from a Figma file through to the API and the deployment, on my own or as part of a team. I also look after Linux servers at InfoData Pro Services, so I know what happens to the code after it ships.</p>
     </div>
+    <h2 class="sub">Skills</h2>
+    <table>
+      <tr><th scope="row">Languages</th><td>TypeScript, JavaScript, Python, SQL, HTML, CSS</td></tr>
+      <tr><th scope="row">Frontend</th><td>React, Redux Toolkit, TanStack Query, Tailwind CSS, Vite, Framer Motion</td></tr>
+      <tr><th scope="row">Backend</th><td>Node.js, Express, WebSockets, FastAPI, Django REST Framework</td></tr>
+      <tr><th scope="row">Data and hosting</th><td>PostgreSQL, Supabase, Vercel, Render, Linux</td></tr>
+      <tr><th scope="row">Security</th><td>Attack testing, access control, rate limiting, row-level security</td></tr>
+      <tr><th scope="row">Web3</th><td>Solana web3.js, SPL tokens, wallet sign-in, Farcaster Mini Apps</td></tr>
+    </table>
   </section>
 
   <section class="contact" id="contact"><div class="wrap">
