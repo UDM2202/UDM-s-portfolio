@@ -47,7 +47,7 @@ module.exports = {
     { role: "Linux Systems Administrator", org: "InfoData Pro Services", date: "Aug 2026 – Present", points: ["Administer Linux web servers, VPS instances and company infrastructure."] }
   ],
   projects: [
-    { name: "PrepJ, exam preparation app", date: "2026", link: ["prep-j-app.vercel.app", "https://prep-j-app.vercel.app"], stack: "React 19, React Router, Tailwind CSS, Canvas API",
+    { name: "PrepJ, exam preparation app", date: "2026", link: ["prepjasgt.com", "https://prepjasgt.com"], stack: "React 19, React Router, Tailwind CSS, Canvas API",
       points: ["Built an 11-screen responsive React application for Nigerian students preparing for the JAMB university entrance exam, with practice questions, results, progress views and a study workspace.",
         "Created a drawing jotter, scientific calculator, notes, goals and to-do tools that save to the device through a shared local storage layer."] },
     { name: "CupFolio, AI portfolio agent", date: "2026", link: ["cupfolio-coral.vercel.app", "https://cupfolio-coral.vercel.app"], stack: "React, Three.js, Solidity, Hardhat, ethers.js",
