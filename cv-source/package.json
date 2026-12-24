@@ -1,0 +1,1 @@
+{ "name": "cv-source", "private": true, "scripts": { "build": "node build.js" }, "dependencies": { "docx": "^9.5.0" } }

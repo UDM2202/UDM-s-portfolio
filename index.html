@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daniel Ulokaji, full-stack software engineer</title>
+<meta name="description" content="Full-stack software engineer working in React, TypeScript, Node.js and Python. Builder of Sphere Design Hub, NoxBingo, Logicstar portals and PrepJ.">
+<meta property="og:title" content="Daniel Ulokaji, full-stack software engineer">
+<meta property="og:description" content="React, TypeScript, Node.js and Python. Software that holds up under load.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231b2a4a'/%3E%3Cpath d='M4 12h24v4H4zM8 16l4 8H4zM24 16l4 8h-8z' fill='%23ffc400'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{--ground:#e9eef5;--sheet:#fff;--ink:#1b2a4a;--soft:#4c5a78;--line:#b9c5d8;--signal:#ffc400;--blue:#2450c4}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ground);color:var(--ink);font:400 1.0625rem/1.6 Archivo,system-ui,sans-serif}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+a{color:var(--blue);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+h1,h2,h3{line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.4rem,6.4vw,4.9rem);font-weight:750;font-stretch:118%;letter-spacing:-.025em;max-width:15ch}
+h2{font-size:clamp(1.8rem,3.6vw,2.7rem);font-weight:720;font-stretch:112%;letter-spacing:-.015em}
+h3{font-size:1.1rem;font-weight:700}
+header.wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 28px;padding-top:22px;padding-bottom:22px}
+header strong{font-stretch:112%}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px}
+nav a{color:var(--ink);padding:6px 0}
+.wrap.hero{padding-top:44px}
+.lede{font-size:1.25rem;max-width:58ch;margin:22px 0 28px;color:var(--soft)}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 20px;font-weight:650;text-decoration:none;color:var(--ink);border:2px solid var(--ink);border-radius:4px}
+.btn.main{background:var(--signal)}
+.btn:hover{background:var(--ink);color:#fff}
+.beam{margin:36px 0 0}
+.beam svg{display:block;width:100%;height:auto;overflow:visible;touch-action:pan-y}
+.load{cursor:grab;touch-action:none}.load:active{cursor:grabbing}
+.load:focus{outline:none}.load:focus-visible rect{stroke:var(--blue);stroke-width:4}
+.load rect{fill:var(--signal)}
+.load text{font:650 15px Archivo,sans-serif;fill:var(--ink);text-anchor:middle;pointer-events:none}
+.beam figcaption{color:var(--soft);font-size:.95rem;max-width:70ch;padding:6px 0 56px}
+.beam output{color:var(--ink);font-weight:700;font-variant-numeric:tabular-nums}
+main>section{padding:76px 0}
+.work{background:var(--sheet)}
+.project{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:22px 52px;padding:60px 0;border-top:2px solid var(--line);scroll-margin-top:12px}
+.project:first-of-type{border-top:0}
+.project>header,.project .intro{grid-column:1/-1}
+.intro h2 small{display:block;font-size:1.05rem;line-height:1.4;font-weight:500;font-stretch:100%;letter-spacing:0;color:var(--soft);margin-top:10px}
+.intro p{max-width:66ch;margin:14px 0 0;font-size:1.13rem}
+.project img{width:100%;height:auto;display:block;border:1px solid var(--line)}
+.project ul{margin:8px 0 22px;padding-left:1.1em}
+.project li{margin-bottom:9px}.project li::marker{color:var(--blue)}
+.project dl{margin:0}.project dt{font-weight:700}.project dd{margin:0 0 14px;color:var(--soft)}
+.about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px 52px}
+.about p{margin:0 0 16px;max-width:64ch}
+table{border-collapse:collapse;width:100%;margin-top:28px}
+th,td{text-align:left;vertical-align:top;padding:14px 0;border-top:1px solid var(--line)}
+th{width:11rem;padding-right:20px;font-weight:700}
+.contact{background:var(--ink);color:#fff}
+.contact p{max-width:52ch;font-size:1.15rem;margin:16px 0 26px}
+.contact .btn{border-color:#fff;color:#fff}.contact .btn.main{color:var(--ink);border-color:var(--signal)}
+.contact .btn:hover{background:#fff;color:var(--ink)}
+.contact :focus-visible{outline-color:var(--signal)}
+@media(max-width:800px){.project,.about{grid-template-columns:minmax(0,1fr)}main>section{padding:52px 0}.project{padding:44px 0}.load text{font-size:19px}th{width:8rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <strong>Daniel Ulokaji</strong>
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a><a href="assets/Daniel_Ulokaji_Software_Engineer_CV.pdf">CV</a></nav>
+</header>
+<main>
+  <div class="wrap hero">
+    <h1>I build software that holds up under load.</h1>
+    <p class="lede">I'm a full-stack engineer working in React, TypeScript, Node.js and Python. I trained as a civil engineer, and I still check my work like one.</p>
+    <div class="actions"><a class="btn main" href="assets/Daniel_Ulokaji_Software_Engineer_CV.pdf" download>Download CV</a><a class="btn" href="https://github.com/UDM2202">View GitHub</a></div>
+    <figure class="beam">
+      <svg id="beam" viewBox="0 0 1100 330" role="group" aria-label="A beam carrying four projects. Move a project to change the bending moment.">
+        <path id="moment" fill="#2450c4" fill-opacity=".14" stroke="#2450c4" stroke-width="3"/>
+        <rect x="50" y="120" width="1000" height="14" fill="#1b2a4a"/>
+        <path id="supports" d="M50 134l20 34H30zM1050 134l20 34h-40z" fill="#1b2a4a"/>
+        <g id="loads"></g>
+      </svg>
+      <figcaption>Four projects on a 12 m beam, 10 kN each. Drag one, or focus it and use the arrow keys. Peak bending moment: <output id="peak"></output></figcaption>
+    </figure>
+  </div>
+
+  <section class="work" id="work" style="padding-top:16px"><div class="wrap">
+
+    <article class="project" id="sphere">
+      <div class="intro"><h2>Sphere Design Hub<small>Formerly StructAI. Head of Sphere Design Hub and full-stack engineer, February 2026 to present</small></h2>
+      <p>A browser-based design platform for reinforced concrete. Engineers describe a member and its loads, and get a full Eurocode 2 design with the working shown.</p></div>
+      <img src="assets/sdh.webp" width="1440" height="900" alt="Sphere Design Hub home page with an interactive two-span beam diagram">
+      <div><h3>What I did</h3><ul>
+        <li>Built Python calculation engines for slabs, beams, columns, foundations and staircases, then checked them against hand calculations and published examples.</li>
+        <li>Found and corrected an unconservative deflection formula shared by several engines.</li>
+        <li>Built Django APIs for organisations, projects and external collaborators.</li>
+        <li>Connected the AI Co-designer to the calculation engine, so its designs come from checked code.</li></ul>
+        <dl><dt>Built with</dt><dd>React, Vite, Tailwind CSS, Python, FastAPI, Django REST Framework</dd></dl>
+        <a href="https://www.spheredesignhub.com">Visit Sphere Design Hub</a></div>
+    </article>
+
+    <article class="project" id="noxbingo">
+      <div class="intro"><h2>NoxBingo<small>Freelance full-stack developer, June 2026 to present</small></h2>
+      <p>A real-money multiplayer bingo game on Solana mainnet, playable on the web and inside Farcaster. The server runs every draw, so players never have to trust each other's browsers.</p></div>
+      <img src="assets/nox.webp" width="1440" height="900" loading="lazy" alt="NoxBingo start screen with sign in and guest play options">
+      <div><h3>What I did</h3><ul>
+        <li>Built the WebSocket game engine with secure random draws, plus reconnect and resume.</li>
+        <li>Implemented on-chain payment checks, automatic token payouts and fallback between blockchain providers.</li>
+        <li>Attacked my own server with a test suite. It started with 12 failures, and after the fixes all 36 checks passed.</li>
+        <li>Added signed wallet challenges, row-level security and connection limits.</li></ul>
+        <dl><dt>Built with</dt><dd>React, TypeScript, Node.js, Express, WebSockets, Supabase, Solana web3.js</dd></dl>
+        <a href="https://www.noxbingo.io">Play NoxBingo</a></div>
+    </article>
+
+    <article class="project" id="logicstar">
+      <div class="intro"><h2>Logicstar<small>Contract frontend developer in a multi-developer team, August 2026 to present</small></h2>
+      <p>A freight brokerage platform that connects shippers, brokers and carriers. I work across all three portals, and built the broker agent portal.</p></div>
+      <img src="assets/logic.webp" width="1440" height="900" loading="lazy" alt="Logicstar login page">
+      <div><h3>What I did</h3><ul>
+        <li>Turned Figma designs into broker screens for carriers, shippers, commissions, quotes and support.</li>
+        <li>Moved three portals from mock data to live APIs across 168 files, removing about 8,500 net lines.</li>
+        <li>Merged long-running branches, resolving 119 conflicts in one release and 59 in another.</li>
+        <li>Made document previews and login redirects safe against malicious input.</li></ul>
+        <dl><dt>Built with</dt><dd>React, Redux Toolkit, TanStack Query, Tailwind CSS, Google Maps API</dd></dl>
+        <a href="https://app.logicstarservices.com">Visit Logicstar</a> (login required)</div>
+    </article>
+
+    <article class="project" id="prepj">
+      <div class="intro"><h2>PrepJ<small>Frontend developer, 2026</small></h2>
+      <p>An exam preparation app for Nigerian students sitting JAMB, the university entrance exam. It is a working frontend, with study data saved on the student's own device.</p></div>
+      <img src="assets/prepj.webp" width="1440" height="900" loading="lazy" alt="PrepJ home dashboard with progress cards and quick actions">
+      <div><h3>What I did</h3><ul>
+        <li>Built 11 responsive screens, from subject choice and practice questions to results.</li>
+        <li>Made a study workspace with a drawing jotter, scientific calculator, notes, goals and to-do list.</li>
+        <li>Wrote a shared storage layer so work survives closing the browser.</li></ul>
+        <dl><dt>Built with</dt><dd>React, React Router, Tailwind CSS, Framer Motion, Canvas API</dd></dl>
+        <a href="https://prep-j-app.vercel.app">Open PrepJ</a></div>
+    </article>
+  </div></section>
+
+  <section id="about"><div class="wrap about">
+    <h2>An engineer first</h2>
+    <div>
+      <p>I graduated from the University of Benin with a First Class in Civil Engineering (4.56/5.0), and was the best final-year student in my department. My thesis compared neural networks with regression for forecasting water demand. The simpler model won, and I reported that.</p>
+      <p>I bring the same habit to software. I compare results with an independent calculation, try to break the thing before someone else does, and say plainly what isn't finished. I use AI coding tools, and I review and test what they produce.</p>
+      <table>
+        <tr><th scope="row">Frontend</th><td>React, TypeScript, Redux Toolkit, TanStack Query, Tailwind CSS, Vite</td></tr>
+        <tr><th scope="row">Backend</th><td>Node.js, Express, WebSockets, Python, FastAPI, Django REST Framework</td></tr>
+        <tr><th scope="row">Data and cloud</th><td>PostgreSQL, Supabase, Vercel, Render, Linux servers</td></tr>
+        <tr><th scope="row">Security</th><td>Attack testing, access control, rate limiting, payment replay protection</td></tr>
+        <tr><th scope="row">Certifications</th><td>Python for Data Science, AI and Development (Coursera), Responsive Web Design (freeCodeCamp)</td></tr>
+      </table>
+    </div>
+  </div></section>
+
+  <section class="contact" id="contact"><div class="wrap">
+    <h2>Hiring? Let's talk.</h2>
+    <p>I'm based in Nigeria and open to remote full-stack and frontend roles.</p>
+    <div class="actions"><a class="btn main" href="mailto:ulokajidaniel@gmail.com">Email Daniel</a><a class="btn" href="https://www.linkedin.com/in/ulokaji-daniel-412546233">LinkedIn</a><a class="btn" href="https://github.com/UDM2202">GitHub</a></div>
+  </div></section>
+</main>
+<script>
+(() => {
+  const NS='http://www.w3.org/2000/svg', small=matchMedia('(max-width:800px)').matches, X0=small?30:50, W=small?500:1000, VW=W+2*X0, BW=small?102:136, L=12, P=10;
+  const svg=document.getElementById('beam'), g=document.getElementById('loads');
+  const loads=[['Sphere',2],['NoxBingo',4.7],['Logicstar',7.4],['PrepJ',10]].map(([name,a])=>({name,a}));
+  if(small){svg.setAttribute('viewBox',`0 0 ${VW} 330`);svg.querySelector('rect').setAttribute('x',X0);svg.querySelector('rect').setAttribute('width',W);document.getElementById('supports').setAttribute('d',`M${X0} 134l20 34h-40zM${X0+W} 134l20 34h-40z`);}
+  const px=m=>X0+m/L*W;
+  const moment=x=>loads.reduce((s,l)=>s+(x<=l.a?P*(L-l.a)/L*x:P*l.a/L*(L-x)),0);
+  function draw(){
+    let peak=0;
+    const pts=[...loads].sort((p,q)=>p.a-q.a).map(l=>{const m=moment(l.a);peak=Math.max(peak,m);return `L${px(l.a)} ${134+m*2.9}`;});
+    document.getElementById('moment').setAttribute('d',`M${X0} 134${pts.join('')}L${X0+W} 134Z`);
+    document.getElementById('peak').textContent=peak.toFixed(1)+' kNm';
+    loads.forEach(l=>{l.el.setAttribute('transform',`translate(${px(l.a)} 0)`);l.el.setAttribute('aria-valuenow',l.a.toFixed(1));l.el.setAttribute('aria-valuetext',l.a.toFixed(1)+' metres from the left support');});
+  }
+  const move=(l,a)=>{l.a=Math.min(L-.8,Math.max(.8,a));draw();};
+  loads.forEach(l=>{
+    const e=l.el=document.createElementNS(NS,'g');
+    e.setAttribute('class','load');
+    for(const [k,v] of Object.entries({tabindex:0,role:'slider','aria-label':l.name+' position','aria-valuemin':.8,'aria-valuemax':L-.8}))e.setAttribute(k,v);
+    e.innerHTML=`<rect x="${-BW/2}" y="22" width="${BW}" height="54" rx="3"/><path d="M0 76v30M-8 104h16L0 119z" stroke="#1b2a4a" stroke-width="3" fill="#1b2a4a"/><text y="56">${l.name}</text>`;
+    e.addEventListener('pointerdown',ev=>{e.setPointerCapture(ev.pointerId);l.drag=true;});
+    e.addEventListener('pointermove',ev=>{if(!l.drag)return;const r=svg.getBoundingClientRect();move(l,((ev.clientX-r.left)/r.width*VW-X0)/W*L);});
+    ['pointerup','pointercancel'].forEach(t=>e.addEventListener(t,()=>l.drag=false));
+    e.addEventListener('keydown',ev=>{const d={ArrowLeft:-.2,ArrowDown:-.2,ArrowRight:.2,ArrowUp:.2}[ev.key];if(d){ev.preventDefault();move(l,l.a+d);}});
+    g.append(e);
+  });
+  draw();
+})();
+</script>
+</body>
+</html>
