@@ -8,12 +8,18 @@
 <meta property="og:title" content="Daniel Ulokaji, full-stack software engineer">
 <meta property="og:description" content="React, TypeScript, Node.js and Python. Software that holds up under load.">
 <meta property="og:type" content="website">
+<meta name="theme-color" content="#e9eef5">
+<script>
+(()=>{let t;try{t=localStorage.getItem('theme')}catch(e){}
+document.documentElement.dataset.theme=t==='dark'||t==='light'?t:matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'})();
+</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231b2a4a'/%3E%3Cpath d='M4 12h24v4H4zM8 16l4 8H4zM24 16l4 8h-8z' fill='%23ffc400'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
 <style>
-:root{--ground:#e9eef5;--sheet:#fff;--ink:#1b2a4a;--soft:#4c5a78;--line:#b9c5d8;--signal:#ffc400;--blue:#2450c4}
+:root{color-scheme:light;--ground:#e9eef5;--sheet:#fff;--ink:#1b2a4a;--soft:#4c5a78;--line:#b9c5d8;--signal:#ffc400;--on-signal:#1b2a4a;--blue:#2450c4;--band:#1b2a4a;--pull:#2450c4;--push:#c2410c;--idle:#8a98b3;--earth:#c3cedf}
+[data-theme=dark]{color-scheme:dark;--ground:#101a30;--sheet:#17233f;--ink:#e8eefa;--soft:#aebbd6;--line:#3a4c74;--blue:#9dbaff;--band:#0a1122;--pull:#7fa6ff;--push:#ff9361;--idle:#5d6f98;--earth:#2a3a5f}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--ground);color:var(--ink);font:400 1.0625rem/1.6 Archivo,system-ui,sans-serif}
@@ -26,22 +32,30 @@ h2{font-size:clamp(1.8rem,3.6vw,2.7rem);font-weight:720;font-stretch:112%;letter
 h3{font-size:1.1rem;font-weight:700}
 header.wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 28px;padding-top:22px;padding-bottom:22px}
 header strong{font-stretch:112%}
-nav{display:flex;flex-wrap:wrap;gap:4px 22px}
+header nav{margin-left:auto}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px}
+.small-btn{font:600 .95rem Archivo,system-ui,sans-serif;color:var(--ink);background:none;border:2px solid var(--ink);border-radius:4px;padding:7px 13px;cursor:pointer}
+.small-btn:hover{background:var(--ink);color:var(--ground)}
 nav a{color:var(--ink);padding:6px 0}
 .wrap.hero{padding-top:44px}
 .lede{font-size:1.25rem;max-width:58ch;margin:22px 0 28px;color:var(--soft)}
 .actions{display:flex;flex-wrap:wrap;gap:12px}
 .btn{display:inline-block;padding:12px 20px;font-weight:650;text-decoration:none;color:var(--ink);border:2px solid var(--ink);border-radius:4px}
-.btn.main{background:var(--signal)}
-.btn:hover{background:var(--ink);color:#fff}
-.beam{margin:36px 0 0}
-.beam svg{display:block;width:100%;height:auto;overflow:visible;touch-action:pan-y}
-.load{cursor:grab;touch-action:none}.load:active{cursor:grabbing}
-.load:focus{outline:none}.load:focus-visible rect{stroke:var(--blue);stroke-width:4}
-.load rect{fill:var(--signal)}
-.load text{font:650 15px Archivo,sans-serif;fill:var(--ink);text-anchor:middle;pointer-events:none}
-.beam figcaption{color:var(--soft);font-size:.95rem;max-width:70ch;padding:6px 0 56px}
-.beam output{color:var(--ink);font-weight:700;font-variant-numeric:tabular-nums}
+.btn.main{background:var(--signal);border-color:var(--signal);color:var(--on-signal)}
+.btn:hover,.btn.main:hover{background:var(--ink);border-color:var(--ink);color:var(--ground)}
+.bridge{margin:30px 0 0;padding-bottom:52px}
+.bridge svg{display:block;width:100%;height:auto}
+.bridge .earth{fill:var(--earth)}.bridge .road{fill:none;stroke:var(--ink);stroke-width:9;stroke-linejoin:round}
+.bridge .member{stroke-linecap:round}.bridge .joint{fill:var(--ink)}
+.truck .box,.truck .cab{fill:var(--signal)}.truck .glass{fill:#1b2a4a}
+.truck circle{fill:var(--ink);stroke:var(--ground);stroke-width:3}
+.truck text{font:700 17px Archivo,sans-serif;fill:#1b2a4a;text-anchor:middle}
+.controls{display:flex;flex-wrap:wrap;align-items:center;gap:12px 26px;margin:14px 0 12px}
+.controls label{display:flex;align-items:center;gap:12px;font-weight:600}
+.controls input{accent-color:var(--blue);width:170px}
+.bridge figcaption{color:var(--soft);font-size:1rem;max-width:72ch}
+.bridge output{color:var(--ink);font-weight:700;font-variant-numeric:tabular-nums}
+.pull{color:var(--pull);font-weight:700}.push{color:var(--push);font-weight:700}
 main>section{padding:76px 0}
 .work{background:var(--sheet)}
 .project{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:22px 52px;padding:60px 0;border-top:2px solid var(--line);scroll-margin-top:12px}
@@ -58,12 +72,12 @@ main>section{padding:76px 0}
 table{border-collapse:collapse;width:100%;margin-top:28px}
 th,td{text-align:left;vertical-align:top;padding:14px 0;border-top:1px solid var(--line)}
 th{width:11rem;padding-right:20px;font-weight:700}
-.contact{background:var(--ink);color:#fff}
+.contact{background:var(--band);color:#fff}
 .contact p{max-width:52ch;font-size:1.15rem;margin:16px 0 26px}
-.contact .btn{border-color:#fff;color:#fff}.contact .btn.main{color:var(--ink);border-color:var(--signal)}
-.contact .btn:hover{background:#fff;color:var(--ink)}
+.contact .btn{border-color:#fff;color:#fff}.contact .btn.main{color:var(--on-signal);border-color:var(--signal)}
+.contact .btn:hover{background:#fff;border-color:#fff;color:#1b2a4a}
 .contact :focus-visible{outline-color:var(--signal)}
-@media(max-width:800px){.project,.about{grid-template-columns:minmax(0,1fr)}main>section{padding:52px 0}.project{padding:44px 0}.load text{font-size:19px}th{width:8rem}}
+@media(max-width:800px){.project,.about{grid-template-columns:minmax(0,1fr)}main>section{padding:52px 0}.project{padding:44px 0}th{width:8rem}header nav{order:3;width:100%;margin:0}.truck text{font-size:19px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -71,20 +85,20 @@ th{width:11rem;padding-right:20px;font-weight:700}
 <header class="wrap">
   <strong>Daniel Ulokaji</strong>
   <nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a><a href="assets/Daniel_Ulokaji_Software_Engineer_CV.pdf">CV</a></nav>
+  <button class="small-btn" id="theme" type="button">Dark mode</button>
 </header>
 <main>
   <div class="wrap hero">
     <h1>I build software that holds up under load.</h1>
     <p class="lede">I'm a full-stack engineer working in React, TypeScript, Node.js and Python. I trained as a civil engineer, and I still check my work like one.</p>
     <div class="actions"><a class="btn main" href="assets/Daniel_Ulokaji_Software_Engineer_CV.pdf" download>Download CV</a><a class="btn" href="https://github.com/UDM2202">View GitHub</a></div>
-    <figure class="beam">
-      <svg id="beam" viewBox="0 0 1100 330" role="group" aria-label="A beam carrying four projects. Move a project to change the bending moment.">
-        <path id="moment" fill="#2450c4" fill-opacity=".14" stroke="#2450c4" stroke-width="3"/>
-        <rect x="50" y="120" width="1000" height="14" fill="#1b2a4a"/>
-        <path id="supports" d="M50 134l20 34H30zM1050 134l20 34h-40z" fill="#1b2a4a"/>
-        <g id="loads"></g>
-      </svg>
-      <figcaption>Four projects on a 12 m beam, 10 kN each. Drag one, or focus it and use the arrow keys. Peak bending moment: <output id="peak"></output></figcaption>
+    <figure class="bridge">
+      <svg id="bridge" role="img" aria-label="Trucks named Sphere, NoxBingo, Logicstar and PrepJ cross a steel truss bridge. The bridge flexes under them and holds."></svg>
+      <div class="controls">
+        <button class="small-btn" id="play" type="button">Pause</button>
+        <label>Truck weight <input id="weight" type="range" min="10" max="40" step="5" value="25"> <output id="tonnes" for="weight">25 t</output></label>
+      </div>
+      <figcaption>The bridge is solved as the trucks move. <span class="pull">Blue members</span> are being pulled, <span class="push">orange members</span> are being pushed, and thicker ones carry more. Largest force now: <output id="force"></output>. Movement is exaggerated so you can see it.</figcaption>
     </figure>
   </div>
 
@@ -165,32 +179,101 @@ th{width:11rem;padding-right:20px;font-weight:700}
 </main>
 <script>
 (() => {
-  const NS='http://www.w3.org/2000/svg', small=matchMedia('(max-width:800px)').matches, X0=small?30:50, W=small?500:1000, VW=W+2*X0, BW=small?102:136, L=12, P=10;
-  const svg=document.getElementById('beam'), g=document.getElementById('loads');
-  const loads=[['Sphere',2],['NoxBingo',4.7],['Logicstar',7.4],['PrepJ',10]].map(([name,a])=>({name,a}));
-  if(small){svg.setAttribute('viewBox',`0 0 ${VW} 330`);svg.querySelector('rect').setAttribute('x',X0);svg.querySelector('rect').setAttribute('width',W);document.getElementById('supports').setAttribute('d',`M${X0} 134l20 34h-40zM${X0+W} 134l20 34h-40z`);}
-  const px=m=>X0+m/L*W;
-  const moment=x=>loads.reduce((s,l)=>s+(x<=l.a?P*(L-l.a)/L*x:P*l.a/L*(L-x)),0);
-  function draw(){
-    let peak=0;
-    const pts=[...loads].sort((p,q)=>p.a-q.a).map(l=>{const m=moment(l.a);peak=Math.max(peak,m);return `L${px(l.a)} ${134+m*2.9}`;});
-    document.getElementById('moment').setAttribute('d',`M${X0} 134${pts.join('')}L${X0+W} 134Z`);
-    document.getElementById('peak').textContent=peak.toFixed(1)+' kNm';
-    loads.forEach(l=>{l.el.setAttribute('transform',`translate(${px(l.a)} 0)`);l.el.setAttribute('aria-valuenow',l.a.toFixed(1));l.el.setAttribute('aria-valuetext',l.a.toFixed(1)+' metres from the left support');});
+  const root=document.documentElement, btn=document.getElementById('theme');
+  const show=()=>{const dark=root.dataset.theme==='dark';btn.textContent=dark?'Light mode':'Dark mode';document.querySelector('meta[name=theme-color]').content=dark?'#101a30':'#e9eef5';};
+  btn.addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('theme',root.dataset.theme)}catch(e){}show();});
+  show();
+})();
+
+// Pratt deck truss, solved with the direct stiffness method.
+(() => {
+  const small=matchMedia('(max-width:800px)').matches;
+  const N=small?4:8, PANEL=5, DEPTH=4, PX=25, X0=small?40:80, DECK=92, SPAN=N*PANEL, VW=SPAN*PX+2*X0, VH=250;
+  const nodes=[], members=[], top=i=>i, bot=i=>N+1+i;
+  for(const y of [0,DEPTH]) for(let i=0;i<=N;i++) nodes.push([i*PANEL,y]);
+  for(let i=0;i<=N;i++){
+    members.push([top(i),bot(i)]);
+    if(i<N){members.push([top(i),top(i+1)],[bot(i),bot(i+1)],i<N/2?[top(i),bot(i+1)]:[top(i+1),bot(i)]);}
   }
-  const move=(l,a)=>{l.a=Math.min(L-.8,Math.max(.8,a));draw();};
-  loads.forEach(l=>{
-    const e=l.el=document.createElementNS(NS,'g');
-    e.setAttribute('class','load');
-    for(const [k,v] of Object.entries({tabindex:0,role:'slider','aria-label':l.name+' position','aria-valuemin':.8,'aria-valuemax':L-.8}))e.setAttribute(k,v);
-    e.innerHTML=`<rect x="${-BW/2}" y="22" width="${BW}" height="54" rx="3"/><path d="M0 76v30M-8 104h16L0 119z" stroke="#1b2a4a" stroke-width="3" fill="#1b2a4a"/><text y="56">${l.name}</text>`;
-    e.addEventListener('pointerdown',ev=>{e.setPointerCapture(ev.pointerId);l.drag=true;});
-    e.addEventListener('pointermove',ev=>{if(!l.drag)return;const r=svg.getBoundingClientRect();move(l,((ev.clientX-r.left)/r.width*VW-X0)/W*L);});
-    ['pointerup','pointercancel'].forEach(t=>e.addEventListener(t,()=>l.drag=false));
-    e.addEventListener('keydown',ev=>{const d={ArrowLeft:-.2,ArrowDown:-.2,ArrowRight:.2,ArrowUp:.2}[ev.key];if(d){ev.preventDefault();move(l,l.a+d);}});
-    g.append(e);
+  const dof=nodes.length*2, fixed=new Set([bot(0)*2,bot(0)*2+1,bot(N)*2+1]);
+  const K=Array.from({length:dof},()=>new Float64Array(dof));
+  const bars=members.map(([a,b])=>{
+    const dx=nodes[b][0]-nodes[a][0], dy=nodes[b][1]-nodes[a][1], L=Math.hypot(dx,dy), c=dx/L, s=dy/L;
+    const d=[a*2,a*2+1,b*2,b*2+1], v=[-c,-s,c,s];
+    d.forEach((p,i)=>d.forEach((q,j)=>K[p][q]+=v[i]*v[j]/L));
+    return {a,b,L,d,v};
   });
-  draw();
+  fixed.forEach(f=>{for(let i=0;i<dof;i++)K[f][i]=K[i][f]=0;K[f][f]=1;});
+  function solve(rhs){
+    const A=K.map((row,i)=>[...row,rhs[i]]);
+    for(let c=0;c<dof;c++){
+      let p=c;for(let i=c+1;i<dof;i++)if(Math.abs(A[i][c])>Math.abs(A[p][c]))p=i;
+      [A[c],A[p]]=[A[p],A[c]];
+      for(let i=0;i<dof;i++){if(i===c||!A[i][c])continue;const f=A[i][c]/A[c][c];for(let j=c;j<=dof;j++)A[i][j]-=f*A[c][j];}
+    }
+    return A.map((row,i)=>row[dof]/row[i]);
+  }
+  // Response to 1 kN on each deck joint. Every truck position is a sum of these.
+  const unit=Array.from({length:N+1},(_,i)=>{const f=new Float64Array(dof);f[top(i)*2+1]=1;return solve(f);});
+
+  const NS='http://www.w3.org/2000/svg', svg=document.getElementById('bridge');
+  svg.setAttribute('viewBox',`0 0 ${VW} ${VH}`);
+  const el=(tag,attrs,parent=svg)=>{const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);parent.append(e);return e;};
+  const base=DECK+DEPTH*PX, R=X0+SPAN*PX;
+  el('path',{class:'earth',d:`M0 ${DECK}H${X0-12}V${base+9}H${X0+20}V${VH}H0ZM${VW} ${DECK}H${R+12}V${base+9}H${R-20}V${VH}H${VW}Z`});
+  bars.forEach(b=>b.el=el('line',{class:'member'}));
+  const joints=nodes.map(()=>el('circle',{class:'joint',r:4.5}));
+  const road=el('path',{class:'road'});
+  const trucks=['Sphere','NoxBingo','Logicstar','PrepJ'].map((name,i)=>{
+    const g=el('g',{class:'truck'});
+    el('rect',{class:'box',x:-66,y:-52,width:100,height:40,rx:3},g);
+    el('path',{class:'cab',d:'M37 -42h17l12 15v15H37z'},g);
+    el('path',{class:'glass',d:'M44 -37h8l7 10H44z'},g);
+    [-44,14,50].forEach(x=>el('circle',{cx:x,cy:-9,r:9},g));
+    el('text',{x:-16,y:-26},g).textContent=name;
+    return {g,offset:-i*GAP()};
+  });
+  function GAP(){return 8.4;}
+  const LOOP=Math.max(SPAN+16,4*GAP());
+  const weight=document.getElementById('weight'), force=document.getElementById('force'), play=document.getElementById('play');
+  let travel=small?17:30, last=0, running=!matchMedia('(prefers-reduced-motion:reduce)').matches, visible=true, stamp=-1e9;
+
+  function draw(now){
+    const P=weight.value*9.81/2, load=new Float64Array(N+1);     // kN on each of two axle groups
+    trucks.forEach(t=>{
+      t.x=((travel+t.offset)%LOOP+LOOP)%LOOP-6;                   // metres from the left support
+      [-1.7,1.7].forEach(d=>{const x=t.x+d;if(x<0||x>SPAN)return;const i=Math.min(N-1,Math.floor(x/PANEL)),f=x/PANEL-i;load[i]+=P*(1-f);load[i+1]+=P*f;});
+    });
+    const u=new Float64Array(dof);
+    load.forEach((w,i)=>{if(w)for(let j=0;j<dof;j++)u[j]+=w*unit[i][j];});
+    const S=small?.0011:.00016, X=i=>X0+nodes[i][0]*PX+u[i*2]*S, Y=i=>DECK+nodes[i][1]*PX+u[i*2+1]*S;
+    let peak=0;
+    bars.forEach(b=>{
+      const n=b.d.reduce((s,d,i)=>s+u[d]*b.v[i],0)/b.L, m=Math.abs(n);peak=Math.max(peak,m);
+      const e=b.el;e.setAttribute('x1',X(b.a));e.setAttribute('y1',Y(b.a));e.setAttribute('x2',X(b.b));e.setAttribute('y2',Y(b.b));
+      e.style.stroke=m<2?'var(--idle)':n>0?'var(--pull)':'var(--push)';
+      e.style.strokeWidth=3+Math.min(9,m/(small?75:130));
+    });
+    joints.forEach((j,i)=>{j.setAttribute('cx',X(i));j.setAttribute('cy',Y(i));});
+    const deck=Array.from({length:N+1},(_,i)=>[X(top(i)),Y(top(i))-4]);
+    road.setAttribute('d',`M0 ${DECK-4}L${deck.map(p=>p.join(' ')).join('L')}L${VW} ${DECK-4}`);
+    trucks.forEach(t=>{
+      const at=x=>{if(x<=0||x>=SPAN)return DECK-4;const i=Math.min(N-1,Math.floor(x/PANEL)),f=x/PANEL-i;return deck[i][1]*(1-f)+deck[i+1][1]*f;};
+      const a=at(t.x-1.7), b=at(t.x+1.7);
+      t.g.setAttribute('transform',`translate(${X0+t.x*PX} ${(a+b)/2-4}) rotate(${Math.atan2(b-a,3.4*PX)*180/Math.PI})`);
+    });
+    if(now-stamp>250){stamp=now;force.textContent=Math.round(peak)+' kN';}
+  }
+  function frame(now){
+    if(!running||!visible)return;
+    travel+=Math.min(.05,(now-last)/1000)*2.6;last=now;draw(now);requestAnimationFrame(frame);
+  }
+  const start=()=>{last=performance.now();requestAnimationFrame(frame);};
+  const label=()=>play.textContent=running?'Pause':'Play';
+  play.addEventListener('click',()=>{running=!running;label();if(running)start();});
+  weight.addEventListener('input',()=>{document.getElementById('tonnes').textContent=weight.value+' t';stamp=-1e9;draw(performance.now());});
+  new IntersectionObserver(([e])=>{const was=visible;visible=e.isIntersecting;if(visible&&!was&&running)start();}).observe(svg);
+  label();draw(0);if(running)start();
 })();
 </script>
 </body>
